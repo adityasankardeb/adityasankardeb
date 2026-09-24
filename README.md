@@ -1,5 +1,5 @@
 # 💫 About Me:
-Incoming CSE undergrad | Building in public | Interested in Quant Developer | Currently learning DSA + Python
+Incoming CSE undergrad | Building in public | Interested in Quant Developer | Currently learning C + Python
 
 
 ## 🌐 Socials:
